@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Jobs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="jobs.html">Jobs</a>
+  <a href="skills.html">Skills</a>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="auth.html">Login</a>
+  <a href="contact.html">Contact</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+</nav>
+
+<div class="page-description">
+  <p>Explore a wide range of job opportunities tailored for graduates. Use the search filters to find positions that match your skills and location.</p>
+</div>
+
+<h1>Job Opportunities</h1>
+<img src="https://images.pexels.com/photos/3183172/pexels-photo-3183172.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260" alt="Team of professionals" class="page-image">
+
+<input type="text" id="search" placeholder="Search job..." onkeyup="filterJobs()">
+<input type="text" id="location" placeholder="Location..." onkeyup="filterJobs()">
+
+<div id="jobs">
+  <div class="card" data-title="software engineer" data-location="johannesburg">
+    <h3>Software Engineer</h3>
+    <p>Johannesburg</p>
+    <p>Description: Develop and maintain software applications. Requires knowledge in programming languages like Java, Python, or JavaScript. Competitive salary and benefits.</p>
+    <button onclick="applyJob('Software Engineer')">Apply</button>
+  </div>
+
+  <div class="card" data-title="marketing intern" data-location="cape town">
+    <h3>Marketing Intern</h3>
+    <p>Cape Town</p>
+    <p>Description: Assist in marketing campaigns, social media management, and market research. Great opportunity for students to gain experience in digital marketing.</p>
+    <button onclick="applyJob('Marketing Intern')">Apply</button>
+  </div>
+
+  <div class="card" data-title="data analyst" data-location="pretoria">
+    <h3>Data Analyst</h3>
+    <p>Pretoria</p>
+    <p>Description: Analyze data to provide insights for business decisions. Skills in Excel, SQL, and data visualization tools preferred. Entry-level position with growth potential.</p>
+    <button onclick="applyJob('Data Analyst')">Apply</button>
+  </div>
+
+  <div class="card" data-title="graphic designer" data-location="durban">
+    <h3>Graphic Designer</h3>
+    <p>Durban</p>
+    <p>Description: Create visual content for marketing materials. Proficiency in Adobe Creative Suite required. Creative role in a dynamic team.</p>
+    <button onclick="applyJob('Graphic Designer')">Apply</button>
+  </div>
+
+  <div class="card" data-title="project manager" data-location="johannesburg">
+    <h3>Project Manager</h3>
+    <p>Johannesburg</p>
+    <p>Description: Oversee project timelines and coordinate teams. Experience in project management methodologies like Agile or Scrum is a plus.</p>
+    <button onclick="applyJob('Project Manager')">Apply</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html> 

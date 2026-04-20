@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GradLink Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <h2>GradLink Hub</h2>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Jobs</a>
+      <a href="skills.html">Skills</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="auth.html">Login</a>
+      <a href="contact.html">Contact</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+    </div>
+  </nav>
+
+  <div class="page-description">
+    <p>GradLink Hub is a platform designed to bridge the gap between education and employment for graduates. Find job opportunities, build essential skills, and connect with mentors to kickstart your career.</p>
+  </div>
+
+  <section class="hero">
+    <h1>Bridge the Gap Between Education and Employment</h1>
+    <p>Find jobs, build skills, and connect with mentors.</p>
+    <div class="slideshow-container">
+      <img id="heroSlide" src="" alt="Graduation and career slideshow" class="hero-image">
+      <div class="slide-controls">
+        <button onclick="prevSlide()">‹</button>
+        <button onclick="nextSlide()">›</button>
+      </div>
+    </div>
+    <button onclick="goTo('jobs.html')">Find Jobs</button>
+    <button onclick="goTo('skills.html')">Build Skills</button>
+  </section>
+
+  <section class="stats">
+    <div>500+ Companies</div>
+    <div>10k+ Success Stories</div>
+    <div>200+ Courses</div>
+  </section>
+
+  <footer style="text-align: center; padding: 20px; background-color: #000080; color: #FFFFFF;">
+    <p>Established 2026 GradLink Hub</p>
+    <p>© 2026 GradLink Hub. All rights reserved.</p>
+    <p><a href="#" style="color: #FFFFFF; text-decoration: none;">Privacy Policy</a> | <a href="#" style="color: #FFFFFF; text-decoration: none;">Terms of Service</a></p>
+  </footer>
+
+  <!-- Terms Modal -->
+  <div id="termsModal" class="modal">
+    <div class="modal-content">
+      <h2>Terms of Service</h2>
+      <p>By using GradLink Hub, you agree to our terms of service. We are committed to providing a safe and inclusive platform for job seekers and employers. Please review our full terms for more details.</p>
+      <button class="close-btn" onclick="acceptTerms()">Accept</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+</html>
